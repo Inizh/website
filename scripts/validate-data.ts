@@ -13,7 +13,7 @@ import {
   PricingSchema,
   ContactSchema,
   SupportSchema,
-} from "../src/lib/schemas.ts";
+} from "../src/lib/schemas";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
