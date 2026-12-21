@@ -1,0 +1,179 @@
+// take images from github
+
+[ 
+{
+  "id": "1",
+  "name": "JCKawin",
+  "tagname": "jckawin", 
+  "role": "Game Designer",
+  "github": "https://github.com/JCKawin"
+},
+{
+  "id": "2",
+  "name": "JaiSuriyaa",
+  "tagname": "Cre@tor",
+  "role": "2D Artist",
+  "github": "https://github.com/jaisuriyaa2007"
+},
+{
+  "id": "3",
+  "name": "Joseph Daniel",
+  "tagname": "JD",
+  "role": "Musician",
+  "github": "https://github.com/JD-2572007"
+},
+{
+  "id": "4",
+  "name": "Aadi Vibhuti",
+  "tagname": "TON-618",
+  "role": "Game Developer",
+  "github": "https://github.com/Aadi-Vibhuti"
+},
+{
+  "id": "5",
+  "name": "",
+  "role": "Gunit Kumar",
+  "tagname": "fexa",
+  "github": "https://github.com/Fexaop"
+}
+]
+
+{
+  "id": "1",
+  "slug": "2D Games",
+  "title": "Space Shooter",
+  "tagline": "Just for a start",
+  "description": "a very simple spaceshooter game",
+  "longDescription": "a very simple spaceshooter game that let's you play with your friends",
+  "genre": ["Playable Game" , "2D" , "Multiplayer"],
+  "platforms": ["PC"],
+  "releaseYear": 2027,
+  "rating": 1,
+  "coverImage": "/images/games/game-name/cover.webp",
+  "screenshots": [
+    "/images/games/game-name/shot-1.webp",
+    "/images/games/game-name/shot-2.webp"
+  ],
+  "trailerUrl": "https://www.youtube.com/keepit_ill_upload",
+  "features": [
+    "Easy Mode if you are new",
+    "Hard Mode if you are a gamer",
+    "Multiplayer if you are commited"
+  ],
+  "story": "Just as a Game",
+  "systemRequirements": {
+    "minimum": {
+      "OS": "Any",
+      "Processor": "Any x86-64 or Arm 800Mhz",
+      "Memory": "256MB",
+      "Graphics": "None",
+      "Storage": "80 MB"
+    },
+    "recommended": {
+      "OS": "Linux 6.12",
+      "Processor": "AMD Athlon 3000G or equvalent",
+      "Memory": "4 GB",
+      "Graphics": "Intel UHD 600 or equalent",
+      "Storage": "80 MB"
+    }
+  },
+  "links": {
+    "steam": "#",
+    "itch": "#",
+    "github": "https://github.com/inizh/space_shooter"
+  },
+  "awards": ["Waste of time - Parents"]
+}
+
+{
+  "id": "2",
+  "slug": "2D Games",
+  "title": "Love Games",
+  "tagline": "Only for commited people",
+  "description": "Super-fast Love games optimised to play with your life partner",
+  "longDescription": "Super-fast Love games optimised to find your life partner",
+  "genre": ["Enjoyable Game" , "2D" , "Multiplayer"],
+  "platforms": ["PC"],
+  "releaseYear": 2026,
+  "rating": 2,
+  "coverImage": "/images/games/game-name/cover.webp",
+  "screenshots": [
+    "/images/games/game-name/shot-1.webp",
+    "/images/games/game-name/shot-2.webp"
+  ],
+  "trailerUrl": "https://www.youtube.com/keepit_ill_upload",
+  "features": [
+    "FLAMES for verification",
+    "Private chatbot but you can talk to only one person forever"
+  ],
+  "story": "Since we are single and unemployed we made this",
+  "systemRequirements": {
+    "minimum": {
+      "OS": "Any",
+      "Processor": "Any x86-64 or Arm 800Mhz",
+      "Memory": "1GB",
+      "Graphics": "None",
+      "Storage": "2 GB"
+    },
+    "recommended": {
+      "OS": "Linux 6.12",
+      "Processor": "AMD Athlon 3000G or equvalent",
+      "Memory": "4 GB",
+      "Graphics": "Intel UHD 600 or equalent",
+      "Storage": "2 GB"
+    }
+  },
+  "links": {
+    "steam": "#",
+    "itch": "#",
+    "github": "https://github.com/inizh/Love_Games"
+  },
+  "awards": []
+}
+
+{
+  "id": "3",
+  "slug": "2D Games",
+  "title": "Yoi-Yurei",
+  "tagline": "Until I Die",
+  "description": "TBD",
+  "longDescription": "TBD",
+  "genre": ["2D" ,"Metrovania" "Multiplayer"],
+  "platforms": ["PC"],
+  "releaseYear": 0000,
+  "rating": 0,
+  "coverImage": "/images/games/game-name/cover.webp",
+  "screenshots": [
+    "/images/games/game-name/shot-1.webp",
+    "/images/games/game-name/shot-2.webp"
+  ],
+  "trailerUrl": "https://www.youtube.com/keepit_ill_upload",
+  "features": [
+    "You can fight",
+    "You can Win",
+    "You can lose",
+  ],
+  "story": "What if Indians made a game",
+  "systemRequirements": {
+    "minimum": {
+      "OS": "Any",
+      "Processor": "Any x86-64 or Arm 1Ghz",
+      "Memory": "2GB",
+      "Graphics": "None",
+      "Storage": "3 GB"
+    },
+    "recommended": {
+      "OS": "Linux 6.12 + ",
+      "Processor": "AMD Ryzen 3 1200 or equvalent",
+      "Memory": "4 GB",
+      "Graphics": "AMD Vega 3 or equalent",
+      "Storage": "3 GB"
+    }
+  },
+  "links": {
+    "steam": "#",
+    "itch": "#",
+    "github": "https://github.com/inizh/Yoi_Yurei"
+  },
+  "awards": []
+}
