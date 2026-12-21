@@ -1,4 +1,33 @@
-.next
+# Dependencies
 node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+.next
+dist
+out
+
+# Local env files
+.env*.local
 .env
-userdetatils.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
